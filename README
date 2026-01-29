@@ -1,6 +1,6 @@
 Infelizmente falou
-- Adicionar a implementação concreta a criação do pedido na RealizarPedido.cs
-    - Iria realizar o consumo do rabbit 
+- Tirar a implementação concreta da controller a adicionar na RealizarPedido.cs
+- Repositories para manipulação de dados
 - CLasses de teste
 - Testes práticos
 - Descrição de testes para QA

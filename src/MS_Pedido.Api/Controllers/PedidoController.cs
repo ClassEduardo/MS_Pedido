@@ -37,11 +37,7 @@ public class PedidoController(
         {
             var mensagemJson = JsonConvert.SerializeObject(request);
 
-            Console.WriteLine($"[MS_Pedido] Enviando para fila: {mensagemJson}");
-
             var resposta = await _rabbitMqRpcProducer.CallAsync("task_queue", mensagemJson);
-
-            Console.WriteLine($"[MS_Pedido] Resposta recebida: {resposta}");
 
             var resultado = JsonConvert.DeserializeObject<EstoqueResponse>(resposta);
 
