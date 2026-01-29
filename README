@@ -1,4 +1,5 @@
 Infelizmente falou
+- Validação de Token JWT com middleware para acessar os endpoints
 - Tirar a implementação concreta da controller a adicionar na RealizarPedido.cs
 - Repositories para manipulação de dados
 - CLasses de teste
