@@ -1,0 +1,6 @@
+@MS_Pedido.Api_HostAddress = http://localhost:5115
+
+GET {{MS_Pedido.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
